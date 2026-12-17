@@ -1,0 +1,257 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: GameUI_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: fed236e9cc39d41689418b15ef834ff6, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 477093888
+    m_Localized: 'CABBAGE
+
+      VS CART'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 498065408
+    m_Localized: PLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259712
+    m_Localized: QUIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259713
+    m_Localized: Leave the cart behind?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259714
+    m_Localized: STAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259715
+    m_Localized: RU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259716
+    m_Localized: EN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259717
+    m_Localized: 'Best: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259718
+    m_Localized: No record yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259719
+    m_Localized: NEW RECORD!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259720
+    m_Localized: DURABILITY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259721
+    m_Localized: CABBAGES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259722
+    m_Localized: REPAIR KITS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259723
+    m_Localized: DELIVERED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259724
+    m_Localized: BAG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259725
+    m_Localized: TIME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259726
+    m_Localized: HERMES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259727
+    m_Localized: AURA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259728
+    m_Localized: "WASD / Arrows \u2014 move, E \u2014 interact"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259729
+    m_Localized: '[E] Open'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259730
+    m_Localized: '[E] Close'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259731
+    m_Localized: '[E] Take and close'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259732
+    m_Localized: '[E] Deliver'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259733
+    m_Localized: 'Picked up: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259734
+    m_Localized: Bag full! Unload at the cart.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259735
+    m_Localized: 'Delivered: {0} (cabbages +{1}, repair +{2})'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259736
+    m_Localized: VICTORY!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259737
+    m_Localized: THE CART FELL APART
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259738
+    m_Localized: 'Run time: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259739
+    m_Localized: 'Cabbages delivered: {0} / {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259740
+    m_Localized: PLAY AGAIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259741
+    m_Localized: MAIN MENU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259742
+    m_Localized: Check GameRules and spawn points
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259743
+    m_Localized: Could not load the scene. Try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259744
+    m_Localized: Press Space / Enter or click to continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259745
+    m_Localized: Talking Cart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259746
+    m_Localized: Player
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259747
+    m_Localized: Cabbages in the chests
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259748
+    m_Localized: Hey, help me out! The cabbages hid in the chests and said I'd never find them in five minutes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259749
+    m_Localized: Wait... You're a talking cart? And cabbages are arguing with you? What's in it for me?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259750
+    m_Localized: Help me gather all the cabbages and I'm yours. Your very own cart!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259751
+    m_Localized: So, deal?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259752
+    m_Localized: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259753
+    m_Localized: Yes, of course
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259754
+    m_Localized: Definitely yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259755
+    m_Localized: "Great, I'm yours! Just hurry up \u2014 I'm old and falling apart. Bring repair kits too!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259756
+    m_Localized: ...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259757
+    m_Localized: Whoa, you actually got them all! So boss, where are we going?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259758
+    m_Localized: I've had enough of these cabbages...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259759
+    m_Localized: Hey, where are you going?! What about me?!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259760
+    m_Localized: Crack... Whose wheel just rolled away?.. (The cart falls apart)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259761
+    m_Localized: Ogo... Didn't even take five minutes!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259762
+    m_Localized: Objective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259763
+    m_Localized: Search the chests for cabbages and useful items. Bring everything to the cart before it falls apart!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259764
+    m_Localized: Got it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259765
+    m_Localized: Press Space / Enter or click
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502259766
+    m_Localized: Empty!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9044960993280
+    m_Localized: ...
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

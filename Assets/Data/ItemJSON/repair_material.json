@@ -1,0 +1,8 @@
+{
+  "id": "repair_material",
+  "itemType": "RepairMaterial",
+  "displayNameRu": "Ремнабор",
+  "displayNameEn": "Repair Kit",
+  "repairAmount": 22,
+  "iconPath": "Assets/Art/Icons/icon_repair.png"
+}

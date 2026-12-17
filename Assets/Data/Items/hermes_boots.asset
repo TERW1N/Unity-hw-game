@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e714c2e95d3407e94839dfdf5bb3dd6, type: 3}
+  m_Name: hermes_boots
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: hermes_boots
+  itemType: 2
+  displayNameRu: "\u0421\u0430\u043F\u043E\u0433\u0438 \u0413\u0435\u0440\u043C\u0435\u0441\u0430"
+  displayNameEn: Hermes Boots
+  cabbageAmount: 0
+  repairAmount: 0
+  moveSpeedBonus: 1.2
+  decaySlowPercent: 0
+  auraSpinSpeedBonus: 0
+  icon: {fileID: 21300000, guid: da15a6711b584a2aaeaf20f35c3e6cc9, type: 3}

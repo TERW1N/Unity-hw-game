@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 813b711849754946909e52a84f93f570, type: 3}
+  m_Name: GameRules
+  m_EditorClassIdentifier: Assembly-CSharp::GameRules
+  baseMoveSpeed: 8
+  carryCapacity: 2
+  baseAuraSpinSpeed: 55
+  requiredCabbages: 8
+  cabbageChestCount: 16
+  repairChestCount: 14
+  hermesChestCount: 8
+  auraChestCount: 6
+  emptyChestCount: 52
+  cabbageItem: {fileID: 11400000, guid: 3e27d0cc662ea48bc89fe7153e1753dd, type: 2}
+  repairItem: {fileID: 11400000, guid: 0e75dd2a6d546427ebc1b416994673db, type: 2}
+  hermesItem: {fileID: 11400000, guid: 82ae0e764518f4899acc92fb1abc6ec1, type: 2}
+  auraItem: {fileID: 11400000, guid: 1221608e95ba541e881e78d007e58323, type: 2}
+  spawnAreaHalfSize: {x: 18, y: 18}
+  minDistanceFromCart: 4.5
+  minDistanceBetweenChests: 3.2
+  cartMaxDurability: 100
+  cartDecayAmount: 2.3
+  cartDecayInterval: 1
+  minDecayMultiplier: 0.25

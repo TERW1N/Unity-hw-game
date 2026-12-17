@@ -1,0 +1,8 @@
+{
+  "id": "hermes_boots",
+  "itemType": "HermesBoots",
+  "displayNameRu": "Сапоги Гермеса",
+  "displayNameEn": "Hermes Boots",
+  "moveSpeedBonus": 1.2,
+  "iconPath": "Assets/Art/Icons/icon_hermes.png"
+}

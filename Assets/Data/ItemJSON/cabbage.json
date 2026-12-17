@@ -1,0 +1,8 @@
+{
+  "id": "cabbage",
+  "itemType": "Cabbage",
+  "displayNameRu": "Токсичная капуста",
+  "displayNameEn": "Toxic Cabbage",
+  "cabbageAmount": 1,
+  "iconPath": "Assets/Art/Icons/icon_cabbage.png"
+}

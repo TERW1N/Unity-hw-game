@@ -1,0 +1,9 @@
+{
+  "id": "aura_farming",
+  "itemType": "AuraFarming",
+  "displayNameRu": "Аура Фарминг",
+  "displayNameEn": "Aura Farming",
+  "decaySlowPercent": 0.12,
+  "auraSpinSpeedBonus": 60,
+  "iconPath": "Assets/Art/Icons/icon_aura_farming.png"
+}
